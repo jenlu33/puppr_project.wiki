@@ -2,4 +2,5 @@ Welcome to the flickr_project wiki!
 
 # Flickr Project Design Documents
 * [Schema](https://github.com/jenlu33/flickr_project/wiki/Database-Schema)
+* [Sample State](https://github.com/jenlu33/flickr_project/wiki/Sample-State)
 
