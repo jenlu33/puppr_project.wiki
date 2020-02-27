@@ -46,3 +46,12 @@
 
 * user_id references user
 * photo_id references photo
+
+## Tags
+| Column Name | Data Type |        Details        |
+|:-----------:|:---------:|:---------------------:|
+| id          | integer   | not null, primary key |
+| photo_id    | integer   | not null, foreign key |
+| title       | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
