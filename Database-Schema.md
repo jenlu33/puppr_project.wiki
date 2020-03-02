@@ -1,5 +1,5 @@
-## Users
-|   Column Name   | Data Type |          Details          |
+## `users`
+|   **Column Name**   | **Data Type** |          **Details**          |
 |:---------------:|:---------:|:-------------------------:|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -9,8 +9,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## Albums
-| Column Name | Data Type |        Details        |
+## `albums`
+| **Column Name** | **Data Type** |        **Details**        |
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -18,10 +18,10 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* user_id references user
+* `user_id` references user
 
-## Photos
-| Column Name | Data Type |        Details        |
+## `photos`
+| **Column Name** | **Data Type** |        **Details**        |
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -31,11 +31,11 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* user_id references user
-* album_id references album
+* `user_id` references user
+* `album_id` references album
 
-## Comments
-| Column Name | Data Type |        Details        |
+## `comments`
+| **Column Name** | **Data Type** |        **Details**        |
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -44,11 +44,11 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* user_id references user
-* photo_id references photo
+* `user_id` references user
+* `photo_id` references photo
 
-## Tags
-| Column Name | Data Type |        Details        |
+## `tags`
+| **Column Name** | **Data Type** |        **Details**        |
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
 | photo_id    | integer   | not null, foreign key |
@@ -56,4 +56,4 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* photo_id references photo
+* `photo_id` references photo
