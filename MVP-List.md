@@ -14,6 +14,7 @@ Puppr is a Flickr clone that allows users to publicly share photos and albums th
   * Users can view all photos of a specific user
 ### 4. Albums(2 days)
   * Logged in users can create a new album
+  * Logged in users can add photos to their own albums
   * Logged in users can edit their own albums
 ### 5. Comments(2 days)
   * Logged in users can comment on photos
