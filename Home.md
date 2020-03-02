@@ -1,5 +1,7 @@
 Welcome to the flickr_project wiki!
 
+Puppr Link Here!
+
 # Flickr Project Design Documents
 * [MVP List](https://github.com/jenlu33/flickr_project/wiki/MVP-List)
 * [Schema](https://github.com/jenlu33/flickr_project/wiki/Database-Schema)
