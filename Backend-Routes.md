@@ -25,11 +25,12 @@
 * `DELETE /api/albums/:id` - removes album
 
 ### **`comments`**
-* `GET /api/comments` - returns a comment
+* `GET /api/comments` - returns relevant comments
 * `POST /api/comments` - creates a comment
 * `PATCH /api/comments/:id` - edits comment
 * `DELETE /api/comments/:id` - removes comment
 
 ### **`tags`**
 * `POST /api/tags` - creates a tag
+* `PATCH /api/tags/:id` - edits a tag
 * `DELETE /api/tags/:id` - deletes a tag
