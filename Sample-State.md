@@ -17,7 +17,7 @@
     albums: {
       1: {
         id: 1,
-        user_id: 2,
+        userId: 2,
         name: 'Summer Vacation 2020'
       }
     }
@@ -25,13 +25,13 @@
     photos: {
       1: {
         id: 1,
-        user_id: 2,
+        userId: 2,
         title: 'Yosemite!',
         caption: 'Funtimes w frands'
       },
       2: {
         id: 2,
-        user_id: 2,
+        userId: 2,
         title: 'Yosemite some more',
         caption: 'I am smol person staring at big rock'
       }
@@ -40,8 +40,8 @@
     comments: {
       1: {
         id: 1,
-        user_id: 1,
-        photo_id: 1,
+        userId: 1,
+        photoId: 1,
         body: 'I wonder if potato could visit Yosemite'
       }
     }
