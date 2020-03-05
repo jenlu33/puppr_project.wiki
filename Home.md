@@ -1,6 +1,6 @@
 Welcome to the flickr_project wiki!
 
-Puppr Link Here!
+[PUPPR](http://puppr-project.herokuapp.com/#/)
 
 # Flickr Project Design Documents
 * [MVP List](https://github.com/jenlu33/flickr_project/wiki/MVP-List)
